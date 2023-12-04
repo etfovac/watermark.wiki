@@ -1,0 +1,1 @@
+[watermark](https://github.com/etfovac/watermark) is maintained by [etfovac](https://github.com/etfovac).
